@@ -1,0 +1,29 @@
+:root{
+  --bg:#0f1720;--panel:#0b1220;--muted:#9aa4b2;--accent:#4f46e5
+}
+*{box-sizing:border-box}
+body,html,#root{height:100%;margin:0;font-family:Inter,Segoe UI,Roboto,Arial}
+body{background:linear-gradient(180deg,#071021 0%, #0b1220 100%);color:#e6eef8}
+.app-root{max-width:900px;margin:24px auto;background:var(--panel);border-radius:8px;overflow:hidden;box-shadow:0 6px 30px rgba(2,6,23,.6)}
+.app-header{padding:16px 20px;font-weight:600;background:linear-gradient(90deg, rgba(79,70,229,0.12), transparent);}
+.app-main{padding:12px}
+.chat-root{display:flex;flex-direction:column;height:70vh}
+.chat-controls{display:flex;gap:8px;padding:8px}
+.name-input{flex:1;padding:8px;border-radius:6px;border:1px solid #1f2a37;background:#071127;color:inherit}
+.clear-btn{padding:8px 12px;border-radius:6px;border:0;background:#872b2b;color:#fff}
+.message-list{flex:1;overflow:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.message{max-width:70%;padding:10px;border-radius:8px;background:rgba(255,255,255,0.04)}
+.message.mine{align-self:flex-end;background:linear-gradient(90deg, rgba(79,70,229,0.18), rgba(79,70,229,0.08))}
+.message .meta{display:flex;gap:8px;font-size:12px;color:var(--muted);margin-bottom:6px}
+.message .body{white-space:pre-wrap}
+.composer{display:flex;gap:8px;padding:12px;border-top:1px solid rgba(255,255,255,0.02)}
+.composer textarea{flex:1;padding:10px;border-radius:6px;border:1px solid #15202b;background:#071127;color:inherit;resize:none;height:64px}
+.send-btn{padding:10px 14px;border-radius:6px;border:0;background:var(--accent);color:#fff}
+
+/* auth styles */
+.auth-root{padding:8px;display:flex;flex-direction:column;gap:8px}
+.auth-form{display:flex;flex-direction:column;gap:8px}
+.auth-form input{padding:8px;border-radius:6px;border:1px solid #15202b;background:#071127;color:inherit}
+.auth-root button{padding:8px 10px;border-radius:6px;border:0;background:#15202b;color:#fff}
+.auth-root button.active{background:var(--accent)}
+
